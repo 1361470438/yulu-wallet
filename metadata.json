@@ -1,0 +1,8 @@
+{
+  "name": "煜露小钱包 (YuLu Wallet)",
+  "description": "A smart, AI-powered expense tracker featuring multi-modal input (voice, text, image), automated categorization, and beautiful data visualization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
